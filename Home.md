@@ -1,9 +1,5 @@
 # BWSB(Better Wither Storm Bowels) survival guide
 ## The Wither Storm
-### Absorption
-At phase 5, the Wither Storm will absorb everything inside the world that is being loaded. But, the Wither Storm will not absorb iron golems, wardens, players, other Wither Storm, sickened entities, withered symbionts, flaming wither skulls, block clusters, falling blocks, tentacles, command blocks, #arrow entity types, #impact_projectiles entity types, wither skulls, items, wither storm heads, ender pearls, and experience orbs.
-### Nightglare
-Starting at phase 1, the Wither Storm will begin to emit glowing, purple particles. (Removed because of Cracker's Wither Storm Mod update)
 ### Converting mobs
 If any creepers, skeletons, spiders, and zombies exist in the world past phase 4, they will be converted into their sickened variants.
 Summoning Stormlusioner
